@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "489374552718",
+    "project_id": "new-mcp-fbee7",
+    "storage_bucket": "new-mcp-fbee7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:489374552718:android:c5560ba17fe9b9302cefdf",
+        "android_client_info": {
+          "package_name": "com.example.new_mcp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1kQlP7CnBOEhyiwA5wrEzfVC7r2AD9OI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
